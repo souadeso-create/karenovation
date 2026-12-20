@@ -235,9 +235,6 @@
   footer img { height: 44px; width: auto; margin-bottom: 12px; }
   .credit { font-size: 12.5px; color: #77716a; margin-top: 10px; }
   .credit a { color: #9a938a; }
-  .acces-admin { display: inline-flex; align-items: center; gap: 6px; margin-top: 12px; font-size: 12.5px; text-decoration: none; color: #8f887f !important; border: 1px solid rgba(255,255,255,.14); border-radius: 50px; padding: 5px 13px; }
-  .acces-admin:hover { color: #fff !important; border-color: rgba(255,255,255,.4); }
-  .acces-admin svg { width: 13px; height: 13px; }
 
   /* Barre du téléphone */
   .barre { position: fixed; left: 0; right: 0; bottom: 0; z-index: 60; display: grid; grid-template-columns: 1fr 1fr; gap: 10px; padding: 10px 12px calc(10px + env(safe-area-inset-bottom)); background: var(--fond); box-shadow: 0 -2px 4px rgba(0, 0, 0, .08); }
